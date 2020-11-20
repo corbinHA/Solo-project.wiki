@@ -1,0 +1,58 @@
+## Users
+|column name|data type|details|
+|---|---|---|
+|`id`|integer|not null, primary key|
+|`firstName`|string(50)|not null|
+|`lastName`|string(50)|not null|
+|`username`|string(50)|not null, unique, indexed|
+|`hashedPassword`|string.binary|not null|
+|`email`|string(100)|not null, unique, indexed|
+|`age`|integer|not null|
+|`createdAt`|datetime|not null|
+|`updatedAt`|datetime|not null|
+
+- unique index on `username`
+- unique index on `email`
+
+## Transactions
+|column name|data type|details|
+|---|---|---|
+|`id`|integer|not null, primary key|
+|`cost`|numeric(6,2)|not null|
+|`reason`|string(255)|not null|
+|`userId`|integer|not null, fkey, indexed|
+|`friendsId`|integer|not null, fkey, indexed|
+|`createdAt`|datetime|not null|
+|`updatedAt`|datetime|not null|
+
+- Sequelize `hasMany` `Transactions` association with `User`
+
+## Owes
+|column name|data type|details|
+|---|---|---|
+|`id`|integer|not null, primary key|
+|`userId`|integer|not null, fkey, indexed| (doing the oweing)
+|`userOwedId`|integer|not null, fkey, indexed| (user Owed)
+|`transactionId`|integer|not null, fkey, indexed|
+|`createdAt`|datetime|not null|
+|`updatedAt`|datetime|not null|
+
+## FriendsJoinTable
+|column name|data type|details|
+|---|---|---|
+|`id`|integer|not null, primary key|
+|`userId`|integer|not null, fkey, indexed|
+|`transactionId`|integer|not null, fkey, indexed|
+|`createdAt`|datetime|not null|
+|`updatedAt`|datetime|not null|
+
+## Friends
+|column name|data type|details|
+|---|---|---|
+|`id`|integer|not null, primary key|
+|`userId`|integer|not null, fkey, indexed|
+|`friendedId`|integer|not null, fkey, indexed|
+|`createdAt`|datetime|not null|
+|`updatedAt`|datetime|not null|
+
+- Sequelize `hasMany` `User` association
