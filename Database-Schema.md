@@ -49,6 +49,9 @@
 |`createdAt`|datetime|not null|
 |`updatedAt`|datetime|not null|
 
+- Sequelize `hasMany` `Transactions` association
+- Sequelize `hasMany` `Users` association
+
 ## Friends
 |column name|data type|details|
 |---|---|---|
@@ -72,4 +75,4 @@
 |`createdAt`|datetime|not null|
 |`updatedAt`|datetime|not null|
 
-- Sequelize `belongsTo` `User`
+- Sequelize `belongsTo` `User` association 
