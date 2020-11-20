@@ -14,7 +14,8 @@
 >  * be able to click on a user to see past transactions
 >    * Show description of the transaction, i.e., the reason for the bill
 3. Having a paying functionality
->  * shows a list of owed amounts and pull's said amounts from users balance
+>  * shows a list of owed amounts 
+>    * click on the owed amount to pay the amount from user balance
 4.  Bonus: Show a profile of the user
 >  * show a total of owed
 >  * show a total of owed to the user
