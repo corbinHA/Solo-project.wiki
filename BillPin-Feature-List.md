@@ -8,6 +8,7 @@
 >     * list of friends to choose from
 >     * input email that friends account is linked to
 >   * Being able to split the bill among friends
+>     * having a choice of splitting equally or a custom amount
 2. Show a feed of transactions you're apart of
 >  * Show either if the user owes or is still owed 
 >  * be able to click on friends to see past transactions from the user profile page
