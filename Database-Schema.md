@@ -7,13 +7,14 @@
 |`username`|string(50)|not null, unique, indexed|
 |`hashedPassword`|string.binary|not null|
 |`email`|string(100)|not null, unique, indexed|
-|`age`|integer|not null|
+|`phoneNumber`|string(12)|not null, unique, indexed|
 |`cardId`|integer|not null, fkey, indexed|
 |`createdAt`|datetime|not null|
 |`updatedAt`|datetime|not null|
 
 - unique index on `username`
 - unique index on `email`
+- unique index on `phoneNumber`
 - Sequelize `hasMany` `Cards`
 
 ## Transactions
