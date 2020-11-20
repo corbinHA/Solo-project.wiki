@@ -8,6 +8,7 @@
 |`hashedPassword`|string.binary|not null|
 |`email`|string(100)|not null, unique, indexed|
 |`age`|integer|not null|
+|`cardId`|integer|not null, fkey, indexed|
 |`createdAt`|datetime|not null|
 |`updatedAt`|datetime|not null|
 
@@ -56,3 +57,15 @@
 |`updatedAt`|datetime|not null|
 
 - Sequelize `hasMany` `User` association
+
+## Card
+|column name|data type|details|
+|---|---|---|
+|`id`|integer|not null, primary key|
+|`nameOnCard`|string(50)|not null|
+|`cardNumber`|numeric(16, 0)|not null|
+|`csc`|numeric(4, 0)|not null|
+|`expDateMonth`|numeric(2, 0)|not null|
+|`expDateYear`|numeric(2, 0)|not null|
+|`createdAt`|datetime|not null|
+|`updatedAt`|datetime|not null|
