@@ -4,7 +4,7 @@
 >   * Set Place/event/reason
 >   * Price
 >   * Paid/who owes
->   * How many people/friends were 
+>   * How many users involved
 >     * list of friends to choose from
 >     * input email that friends account is linked to
 >   * Being able to split the bill among friends
