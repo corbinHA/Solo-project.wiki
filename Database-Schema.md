@@ -14,13 +14,14 @@
 
 - unique index on `username`
 - unique index on `email`
+- Sequelize `hasMany` `Cards`
 
 ## Transactions
 |column name|data type|details|
 |---|---|---|
 |`id`|integer|not null, primary key|
 |`cost`|numeric(6,2)|not null|
-|`reason`|string(255)|not null|
+|`reason`|string(50)|not null|
 |`userId`|integer|not null, fkey, indexed|
 |`friendsId`|integer|not null, fkey, indexed|
 |`createdAt`|datetime|not null|
@@ -58,7 +59,7 @@
 
 - Sequelize `hasMany` `User` association
 
-## Card
+## CardInformation
 |column name|data type|details|
 |---|---|---|
 |`id`|integer|not null, primary key|
@@ -69,3 +70,5 @@
 |`expDateYear`|numeric(2, 0)|not null|
 |`createdAt`|datetime|not null|
 |`updatedAt`|datetime|not null|
+
+- Sequelize `belongsTo` `User`
