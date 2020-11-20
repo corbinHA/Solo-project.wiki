@@ -7,7 +7,7 @@
 |`username`|string(50)|not null, unique, indexed|
 |`hashedPassword`|string.binary|not null|
 |`email`|string(100)|not null, unique, indexed|
-|`balance`|numeric(10, 2)|not null|
+|`balance`|numeric(7, 2)|not null|
 |`createdAt`|datetime|not null|
 |`updatedAt`|datetime|not null|
 
