@@ -5,8 +5,7 @@
 >   * Price
 >   * Paid/who owes
 >   * How many users involved
->     * list of friends to choose from
->     * input email that friends account is linked to
+>     * input email that other the user's account is linked to
 >   * Being able to split the bill among friends
 >     * having a choice of splitting equally
 2. Show a feed of transactions you're apart of
@@ -15,7 +14,7 @@
 >    * Show description of the transaction, i.e., the reason for the bill
 3. Having a paying functionality
 >  * shows a list of owed amounts 
->    * click on the owed amount to pay the amount from user balance
+>    * click on the owed amount to pay the amount from the user balance
 4.  Bonus: Show a profile of the user
 >  * show a total of owed
 >  * show a total of owed to the user
