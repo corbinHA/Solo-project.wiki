@@ -13,9 +13,9 @@
 >  * Show either if the user owes or is still owed 
 >  * be able to click on a user to see past transactions
 >    * Show description of the transaction, i.e., the reason for the bill
-3. Having a paying function 
->  * 
-4. Show a profile of the user
+3. Having a paying functionality
+>  * shows a list of owed amounts and pull's said amounts from users balance
+4.  Bonus: Show a profile of the user
 >  * show a total of owed
 >  * show a total of owed to the user
 >  * able to store credit card information
