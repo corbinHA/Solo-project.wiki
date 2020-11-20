@@ -1,22 +1,3 @@
-BillPin
-
-## Users
-* username (string)
-* password (string)
-* Email
-* iOwesId
-* owesMeId
-
-## Transactions
-* Cost
-* place/event
-* userId
-
-## Owes
-* iOwe
-* owesMe
-* transactionId
-* userId
 
 ### Feature List to Implement
 1. Create Transactions
