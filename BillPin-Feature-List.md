@@ -3,7 +3,6 @@
 1. Create Transactions
 >   * Set Place/event/reason
 >   * Price
->   * Paid/who owes
 >   * How many users involved
 >     * input email that other the user's account is linked to
 >   * Being able to split the bill among friends
