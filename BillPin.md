@@ -1,8 +1,8 @@
 BillPin
 
 ## Users
-* username
-* password
+* username (string)
+* password (string)
 * Email
 * iOwesId
 * owesMeId
@@ -17,8 +17,6 @@ BillPin
 * owesMe
 * transactionId
 * userId
-
-# Features List
 
 ### Feature List to Implement
 1. Create Transactions
